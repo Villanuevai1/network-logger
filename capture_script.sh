@@ -34,3 +34,11 @@ sudo tcpdump -r "$PCAP_FILE" -tttt -n > "$TXT_FILE"
 
 echo "Capture complete!"
 echo "You can open the PCAP file with Wireshark or review the TXT log directly."
+
+# To make the scrip runnable 
+# chmod +x capture_script.sh
+
+#./capture_script.sh
+
+
+
